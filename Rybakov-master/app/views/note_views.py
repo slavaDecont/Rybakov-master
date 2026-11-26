@@ -212,6 +212,8 @@ class PuzzleCaptcha:
 
         return reference_img
 
+
+
     def verify(self, token: str, fragment_order: list[int]) -> bool:
         challenge = self.challenges.get(token)
         if not challenge:
