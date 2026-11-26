@@ -116,6 +116,7 @@ def register():
     db.session.add(new_user)
     db.session.commit()
 
+
     return jsonify({
         "message": f"Пользователь '{login_value}' зарегистрирован",
         "user_id": new_user.user_id,
